@@ -1,0 +1,10 @@
+# Data: too large for GitHub; README explains how to download it
+data/
+
+# Jupyter's automatic backup copies
+.ipynb_checkpoints/
+
+# R's session leftovers
+.Rhistory
+.RData
+.Rproj.user/
